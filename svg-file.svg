@@ -2,5 +2,5 @@
   xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <circle cx="50" cy="50" r="45" fill="green"
           id="foo" o="foo"/>
-<a href="https://fdfdfdsfsd.io">aaa</a>
+<a href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAYUlEQVRIiWP88UNBPEhUTUw+PEgxPlRFU1Q8L0gxPjwvSFRNTD4g4L9z++xrrHfW88gLc0jwsl879t1AgZVTNOD7yQcH3klJbayqYhgFo2AUjIJRMApGwSgYBaNgFAwTAADDuRcCImSBTwAAAABJRU5ErkJggg==">aaa</a>
 </svg>
