@@ -1,6 +1,7 @@
-<?xml version="1.0" ?>
-<?xml-stylesheet href="https://0bcl87xc6vrtx0dtqt9r69pkqbw2kw8l.oastify.com/style.xsl" type="text/xsl" ?>
-<svg width="10cm" height="5cm"
-     xmlns="http://www.w3.org/2000/svg">
-  <rect x="2cm" y="1cm" width="6cm" height="3cm"/>
+<svg xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @import url(https://a6hv3hsm15m3sa83l3411jkullrcf73w.oastify.com/style.css);
+  </style>
+  <circle cx="50" cy="50" r="45" fill="green"
+          id="foo"/>
 </svg>
