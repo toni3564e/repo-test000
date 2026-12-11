@@ -1,6 +1,6 @@
 <svg width="200" height="200"
   xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <text x="100" y="100" font-size="45" fill="blue" > 
+    <text x="1000" y="1000" font-size="25" fill="blue" > 
     SVG INJECTION TEST
     </text>
 
