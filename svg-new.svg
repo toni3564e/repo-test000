@@ -1,4 +1,11 @@
-<svg width="200" height="200"
-  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-  <image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAYUlEQVRIiWP88UNBPEhUTUw+PEgxPlRFU1Q8L0gxPjwvSFRNTD4g4L9z++xrrHfW88gLc0jwsl879t1AgZVTNOD7yQcH3klJbayqYhgFo2AUjIJRMApGwSgYBaNgFAwTAADDuRcCImSBTwAAAABJRU5ErkJggg==" height="200" width="200"/>
-</svg>
+    <text id="ReferencedText">
+      SVG INJECTION TEST
+    </text>
+  </defs>
+  <desc>Example tref01 - inline vs reference text content</desc>
+  <text x="100" y="100" font-size="45" fill="blue" >
+    Inline character data
+  </text>
+  <text x="100" y="200" font-size="45" fill="red" >
+    <tref xlink:href="#ReferencedText"/>
+  </text>
