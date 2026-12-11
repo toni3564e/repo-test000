@@ -1,8 +1,4 @@
-<svg width="500" height="500"
-xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<circle cx="50" cy="50" r="45" fill="green"
-id="foo"/>
-<foreignObject width="500" height="500">
-<iframe xmlns="http://www.w3.org/1999/xhtml" src="https://%63%74%64%72%37%64%6d%35%6e%69%75%37%72%6d%37%69%74%76%6f%67%34%63%77%66%63%70%38%6b%73%77%78%74%79%2e%6f%61%73%74%2e%70%72%6f"/>
-</foreignObject>
+<svg width="200" height="200"
+  xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAIAAAD8GO2jAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAYUlEQVRIiWP88UNBPEhUTUw+PEgxPlRFU1Q8L0gxPjwvSFRNTD4g4L9z++xrrHfW88gLc0jwsl879t1AgZVTNOD7yQcH3klJbayqYhgFo2AUjIJRMApGwSgYBaNgFAwTAADDuRcCImSBTwAAAABJRU5ErkJggg==" height="200" width="200"/>
 </svg>
