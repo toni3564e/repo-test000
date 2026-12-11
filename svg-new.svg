@@ -3,12 +3,5 @@
      <text id="ReferencedText">
       SVG INJECTION TEST
     </text>
-  </defs>
-  <desc>Example tref01 - inline vs reference text content</desc>
-  <text x="100" y="100" font-size="45" fill="blue" >
-    Inline character data
-  </text>
-  <text x="100" y="200" font-size="45" fill="red" >
-    <tref xlink:href="#ReferencedText"/>
-  </text>
+
 </svg>
